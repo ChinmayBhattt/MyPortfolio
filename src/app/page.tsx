@@ -26,7 +26,7 @@ export default function PortfolioPage() {
           <div className="container">
             <div className="status-badge">
               <span className="status-dot" />
-              <span>Available for Agentic AI &amp; Product roles</span>
+              <span>B.Tech AI &amp; DS · Community, AI &amp; Web</span>
             </div>
 
             <h1 className="hero-title">
@@ -38,7 +38,7 @@ export default function PortfolioPage() {
             <div className="hero-grid">
               <div>
                 <p className="hero-bio">
-                  Agentic AI Engineer &amp; Product Builder in India. I build autonomous AI systems and developer platforms reaching <strong>5M+ impressions &amp; 50K+ builders</strong> — Co-Founder at Hacker&apos;s Unity, Product Manager at Trainzex AI, and Technical Trainer at Internmitra &amp; Nexaboy Solutions.
+                  B.Tech student with 1.5 years of practical experience in developer community building, hackathon management, and technical event operations — alongside building AI agents and Next.js web apps. Operations Manager at Hacker&apos;s Unity (<strong>50K+ members &amp; 5M impressions</strong>), Web Dev &amp; SEO Intern at Trainzex AI, and Technical Mentor at NexBora Technologies.
                 </p>
                 <div className="hero-actions">
                   <a href="#work" className="btn btn-primary">
@@ -69,7 +69,7 @@ export default function PortfolioPage() {
         {/* Project Index Strip */}
         <section className="index-strip" aria-label="Project Index">
           <div className="container index-inner">
-            <span className="index-label">6 Projects</span>
+            <span className="index-label">5 Projects</span>
             <div className="index-items">
               {PROJECT_INDEX.map((item) => (
                 <a key={item.label} href={item.href} className="index-link">
@@ -78,7 +78,7 @@ export default function PortfolioPage() {
                 </a>
               ))}
             </div>
-            <span className="index-years">2024 — Present</span>
+            <span className="index-years">2025 — 2026</span>
           </div>
         </section>
 
@@ -190,16 +190,16 @@ export default function PortfolioPage() {
             <div className="spotlight-card">
               <div className="spotlight-meta">
                 <span className="pill-latest">Highlight</span>
-                <span className="spotlight-topic">Developer Ecosystem &amp; Leadership</span>
+                <span className="spotlight-topic">Developer Community &amp; Hackathon Operations</span>
               </div>
               <h3 className="spotlight-title">
-                Global Rank #7 on GitHub &amp; 5M+ Platform Impressions at Hacker&apos;s Unity
+                50,000+ Members, 5M Impressions &amp; 7 Startups Launched at Hacker&apos;s Unity
               </h3>
               <p className="spotlight-desc">
-                Recognized globally for developer ecosystem engagement (#7 Global Rank on GitHub), while building a 10K+ LinkedIn audience generating 250K+ impressions and 15K+ engagements — helping students move beyond hackathon prototypes into real-world products and startups.
+                Organized 10+ National and International Hackathons (HackStorm, WCHL 2025, ChatGPT Codex Hackathon, SPHINX at MNIT, CodeWars, Code Yudh Chandigarh), hosted 15+ tech events across Jaipur, Mumbai, and Delhi, and established 3 official campus chapters at PCU, S.S. Jain Subodh P.G. College, and Arya College of Engineering.
               </p>
               <div className="spotlight-footer">
-                <span>2025 — 2026 · India &amp; UK</span>
+                <span>Jun 2025 — Nov 2026 · Jaipur, Mumbai &amp; Delhi</span>
                 <a
                   href="https://github.com/ChinmayBhattt"
                   target="_blank"
@@ -258,7 +258,7 @@ export default function PortfolioPage() {
       <footer className="footer" id="contact">
         <div className="container">
           <h2 className="footer-headline">
-            Got an AI product that ships?
+            Got an AI or web product to ship?
             <span className="accent">Let&apos;s talk.</span>
           </h2>
 

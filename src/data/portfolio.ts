@@ -7,7 +7,7 @@ export interface ProjectMetric {
 
 export interface FeaturedProject {
   id: string;
-  mockupType: "hackers-unity" | "harpy-ai" | "github-issue-agent" | "anveshak-ai";
+  mockupType: "hackers-unity" | "harpy-ai" | "github-issue-agent";
   dotColor: AccentColor;
   ctaColor: AccentColor;
   eyebrow: string;
@@ -23,7 +23,7 @@ export interface FeaturedProject {
 
 export interface ClientProject {
   id: string;
-  mockupType: "txai-client" | "client-reflection-scrap";
+  mockupType: "staycation-villas" | "reflection-scrap";
   dotColor: AccentColor;
   ctaColor: AccentColor;
   eyebrow: string;
@@ -42,19 +42,18 @@ export interface ExperienceItem {
 }
 
 export const HERO_STATS = [
-  { value: "5M+", label: "Platform impressions" },
-  { value: "50K+", label: "Community network" },
-  { value: "60K+", label: "Students mentored" },
-  { value: "#7", label: "Global GitHub rank" },
+  { value: "5M", label: "Platform impressions" },
+  { value: "50K+", label: "Community members" },
+  { value: "10+", label: "Hackathons organized" },
+  { value: "7", label: "Startups launched" },
 ];
 
 export const PROJECT_INDEX: { label: string; href: string; dot: AccentColor }[] = [
   { label: "Hacker's Unity", href: "#project-hackers-unity", dot: "blue" },
-  { label: "Harpy AI", href: "#project-harpy-ai", dot: "coral" },
+  { label: "Harpy AI - Harness Agent", href: "#project-harpy-ai", dot: "coral" },
   { label: "GitHub Issue Agent", href: "#project-github-issue-agent", dot: "purple" },
-  { label: "AnveshakAI", href: "#project-anveshak-ai", dot: "emerald" },
-  { label: "TxAI Client", href: "#clients", dot: "amber" },
-  { label: "Client Reflection Scrap", href: "#clients", dot: "teal" },
+  { label: "Staycation Villas", href: "#clients", dot: "amber" },
+  { label: "Reflection Scrap Solutions", href: "#clients", dot: "teal" },
 ];
 
 export const FEATURED_PROJECTS: FeaturedProject[] = [
@@ -63,17 +62,23 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     mockupType: "hackers-unity",
     dotColor: "blue",
     ctaColor: "blue",
-    eyebrow: "Hacker's Unity · 2025 — Present",
-    title: "Hacker's Unity Platform",
+    eyebrow: "Hacker's Unity · Jun 2025 — Nov 2026",
+    title: "Hacker's Unity Operations",
     description:
-      "Co-founded and engineered a student-focused technology organization and web platform connecting 50,000+ builders across India and the UK. Generated over 5 million platform impressions while organizing 10+ National & Global hackathons (HackStorm 1.0, HackVision, CodeWars, WCHL 2025) and 30+ tech events across Jaipur, Mumbai, and Delhi.",
+      "Served as Operations Manager leading developer community building, hackathon management, and technical event operations. Organized 10+ National and International Hackathons (HackStorm, WCHL 2025, ChatGPT Codex Hackathon, SPHINX at MNIT, CodeWars, Code Yudh Chandigarh), hosted 15+ tech events across Jaipur, Mumbai, and Delhi, and established 3 official campus chapters while helping grow the network to 50,000+ members and 5 million impressions.",
     metrics: [
-      { value: "5M+", label: "Platform impressions" },
-      { value: "50K+", label: "India & UK network" },
-      { value: "10+", label: "National & Global hackathons" },
+      { value: "10+", label: "National & Int'l hackathons" },
+      { value: "15+", label: "Tech events hosted" },
+      { value: "3", label: "Official campus chapters" },
     ],
-    tags: ["Next.js", "Supabase", "Agentic AI", "n8n", "SEO"],
-    ctaLabel: "Explore impact →",
+    tags: [
+      "Hackathon Operations",
+      "Campus Outreach",
+      "Public Speaking",
+      "Workshop Facilitation",
+      "Community Building",
+    ],
+    ctaLabel: "Explore experience →",
     ctaHref: "#experience",
     external: false,
     reversed: false,
@@ -83,16 +88,22 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     mockupType: "harpy-ai",
     dotColor: "coral",
     ctaColor: "coral",
-    eyebrow: "Agentic AI · 2025 — Present",
-    title: "Harpy AI",
+    eyebrow: "Harness Agent · Cloudflare Workers AI",
+    title: "Harpy AI - Harness Agent",
     description:
-      "Traditional AI is trapped in a chat box. Harpy AI authenticates directly into your applications and completes real tasks inside them — bridging LLM reasoning with authenticated session state and autonomous multi-step execution.",
+      "Built AI-powered version control, token activity sync, and a code explorer for projects, libraries, and workspace files. Added a Chrome DevTools Protocol (CDP) controller, tools to generate and read canvases, and a zero-dependency scanner that uses OCR to read documents and images.",
     metrics: [
-      { value: "Auth-First", label: "Direct app login & state" },
-      { value: "Autonomous", label: "In-app task completion" },
-      { value: "Open Source", label: "Public GitHub repo" },
+      { value: "CDP", label: "Browser controller" },
+      { value: "OCR", label: "Zero-dep doc scanner" },
+      { value: "Workers AI", label: "Qwen 3.8 & Gemma 4" },
     ],
-    tags: ["Python", "Agentic AI", "LLMs", "LangGraph", "Automation"],
+    tags: [
+      "Cloudflare Workers AI",
+      "@cf/qwen/qwen3.8-27b",
+      "gemma-4-26b-a4b-it",
+      "Supabase",
+      "CDP",
+    ],
     ctaLabel: "GitHub →",
     ctaHref: "https://github.com/ChinmayBhattt/Harpy-Agentic-AI",
     external: true,
@@ -103,67 +114,47 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     mockupType: "github-issue-agent",
     dotColor: "purple",
     ctaColor: "purple",
-    eyebrow: "Autonomous Coding · 2025",
+    eyebrow: "Autonomous Coding · Python & LangGraph",
     title: "GitHub Issue Agent",
     description:
-      "Autonomous multi-agent AI coding system built for any public GitHub repository. Powered by Google Gemini API and orchestrated with LangGraph to triage issues, investigate codebases, write patches, run tests, and open Pull Requests — paired with a live job inspector, diff viewer, and PR audit tracker.",
+      "Built AI agents that classify GitHub issues by priority and trace bugs to the relevant source files. Automated patch generation, testing, and the creation of pull requests for review.",
     metrics: [
-      { value: "Gemini API", label: "Codebase reasoning" },
-      { value: "LangGraph", label: "Multi-agent pipeline" },
-      { value: "Auto PRs", label: "End-to-end resolution" },
+      { value: "Priority", label: "Issue classification" },
+      { value: "Bug Trace", label: "Source file localization" },
+      { value: "Auto PRs", label: "Patch, test & review" },
     ],
-    tags: ["Python", "LangGraph", "Gemini API", "Next.js", "TypeScript"],
+    tags: ["Python", "LangGraph", "Google Gemini", "GitHub"],
     ctaLabel: "GitHub →",
     ctaHref: "https://github.com/ChinmayBhattt/GitHub-Issue-Agent",
     external: true,
     reversed: false,
   },
-  {
-    id: "project-anveshak-ai",
-    mockupType: "anveshak-ai",
-    dotColor: "emerald",
-    ctaColor: "emerald",
-    eyebrow: "Decentralized AI · 2025",
-    title: "AnveshakAI (ICP)",
-    description:
-      "A decentralized AI-powered knowledge platform running entirely on the Internet Computer Protocol (ICP). Built as a personalized AI that becomes an expert in any domain you provide while ensuring data privacy and decentralization through blockchain technology.",
-    metrics: [
-      { value: "On-Chain", label: "Internet Computer (ICP)" },
-      { value: "Domain RAG", label: "Custom expert knowledge" },
-      { value: "Privacy-First", label: "Decentralized compute" },
-    ],
-    tags: ["ICP", "RAG", "LLMs", "Python", "Blockchain"],
-    ctaLabel: "View on GitHub →",
-    ctaHref: "https://github.com/ChinmayBhattt",
-    external: true,
-    reversed: true,
-  },
 ];
 
 export const CLIENT_PROJECTS: ClientProject[] = [
   {
-    id: "txai-client",
-    mockupType: "txai-client",
+    id: "staycation-villas",
+    mockupType: "staycation-villas",
     dotColor: "amber",
     ctaColor: "amber",
-    eyebrow: "Client Project · Trainzex AI",
-    title: "TxAI Client",
+    eyebrow: "Client Website · Trainzex AI",
+    title: "Staycation Villas",
     description:
-      "End-to-end AI-powered client platform delivered at Trainzex AI — streamlining business workflows, ERP operations, and technical SEO performance.",
-    tags: ["Agentic AI", "ERP", "SEO", "Automation"],
+      "Built with Next.js and React using Supabase for data storage and Resend for email. Integrated Razorpay so guests can pay for villa bookings online, and improved on-page SEO for villa searches by including destination names in page metadata.",
+    tags: ["Next.js", "React", "Supabase", "Razorpay", "Resend", "SEO"],
     ctaLabel: "GitHub →",
-    ctaHref: "https://github.com/ChinmayBhattt/TxAI-Client",
+    ctaHref: "https://github.com/ChinmayBhattt",
   },
   {
-    id: "client-reflection-scrap",
-    mockupType: "client-reflection-scrap",
+    id: "reflection-scrap",
+    mockupType: "reflection-scrap",
     dotColor: "teal",
     ctaColor: "emerald",
-    eyebrow: "Client Project · Data & Automation",
-    title: "Client Reflection Scrap",
+    eyebrow: "Client Website · Trainzex AI",
+    title: "Reflection Scrap Solutions LLP",
     description:
-      "Automated client data extraction and reflection scraping system engineered for structured intelligence gathering and business workflow automation.",
-    tags: ["Python", "Web Scraping", "Automation", "APIs"],
+      "Built with Next.js and React using Supabase for data storage and Resend for email. Implemented a customer form to request scrap pickups and added an XML sitemap to help search engines discover and index the company's service pages.",
+    tags: ["Next.js", "React", "Supabase", "Resend", "XML Sitemap"],
     ctaLabel: "GitHub →",
     ctaHref: "https://github.com/ChinmayBhattt/Client-Reflection-Scrap",
   },
@@ -172,68 +163,60 @@ export const CLIENT_PROJECTS: ClientProject[] = [
 export const EXPERIENCES: ExperienceItem[] = [
   {
     company: "Hacker's Unity",
-    subtitle: "5M+ website impressions · 50K+ community network",
-    role: "Co-Founder",
-    dates: "May 2025 — Present",
+    subtitle: "10+ hackathons · 15+ tech events · 3 campus chapters · 50K+ members · 7 startups",
+    role: "Operations Manager",
+    dates: "Jun 2025 — Nov 2026",
+  },
+  {
+    company: "NexBora Technologies",
+    subtitle: "Mentored students on AI & web projects, APIs, databases & ERP-System-For-School",
+    role: "Technical Mentor",
+    dates: "Jun 2026",
   },
   {
     company: "Trainzex AI",
-    subtitle: "Client AI products, ERP systems & technical SEO",
-    role: "Product Manager",
-    dates: "Dec 2025 — Present",
+    subtitle: "Built Staycation Villas & Reflection Scrap Solutions LLP with Next.js, Supabase & SEO",
+    role: "Web Development and SEO Intern",
+    dates: "Dec 2025 — Feb 2026",
   },
   {
-    company: "Internmitra",
-    subtitle: "Trained & mentored 60,000+ students in AI & Web",
-    role: "Technical Trainer",
-    dates: "May 2026 — Aug 2026",
-  },
-  {
-    company: "Nexaboy Solutions",
-    subtitle: "Trained students to architect & build real-world products",
-    role: "Technical Trainer",
-    dates: "2025 — 2026",
-  },
-  {
-    company: "Arya College of Engineering & IT",
-    subtitle: "BTech in Artificial Intelligence & Data Science",
-    role: "Undergraduate",
-    dates: "2021 — 2025",
+    company: "Arya College of Engineering and IT",
+    subtitle: "B.Tech. in Artificial Intelligence and Data Science · Jaipur, India",
+    role: "Undergraduate Student",
+    dates: "2024 — 2028",
   },
 ];
 
 export const SKILL_GROUPS = [
   {
-    title: "Concepts",
-    items: ["Generative AI", "LLMs", "Agentic AI", "AI Agents", "RAG", "AI Automation"],
-  },
-  {
-    title: "Frameworks",
+    title: "Community",
     items: [
-      "LangChain",
-      "LangGraph",
-      "LangSmith",
-      "CrewAI",
-      "Mem0",
-      "Pydantic AI",
-      "Firebase",
-      "Streamlit",
-      "LangFlow",
+      "Hackathon operations",
+      "Public speaking",
+      "Student mentoring",
+      "Workshop facilitation",
+      "Campus outreach",
     ],
   },
   {
-    title: "Languages & Tools",
+    title: "Web & AI",
+    items: ["TypeScript", "React", "Next.js", "Tailwind CSS", "Python", "LangChain", "Gemini"],
+  },
+  {
+    title: "Cloud & Data",
+    items: ["Cloudflare", "Supabase", "Upstash Redis", "Cloudinary", "PostgreSQL", "Vercel"],
+  },
+  {
+    title: "APIs & Tools",
+    items: ["Razorpay", "Resend", "NewsAPI", "Quill", "Postman", "MCP Integration", "SEO"],
+  },
+  {
+    title: "Deployment",
     items: [
-      "Python",
-      "C++",
-      "Git",
-      "Claude Code",
-      "n8n",
-      "Zapier",
-      "Supabase",
-      "Razorpay",
-      "Cursor",
-      "Figma",
+      "Version control (Git)",
+      "GitHub Actions",
+      "FTP/FTPS deployment scripts",
+      "FileZilla",
     ],
   },
 ];

@@ -45,7 +45,7 @@ export function Navbar({ onOpenResume }: NavbarProps) {
               Experience
             </a>
             <button type="button" className="nav-link" onClick={onOpenResume}>
-              Résumé
+              Resume
             </button>
             <a href="#contact" className="nav-link">
               Contact

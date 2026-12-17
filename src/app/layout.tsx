@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Chinmay Bhatt — Agentic AI Engineer & Product Builder",
+  title: "Chinmay Bhatt — Developer Community, AI & Web Builder",
   description:
-    "Portfolio of Chinmay Bhatt — Agentic AI Engineer, Product Manager, and Co-Founder of Hacker's Unity. Building autonomous AI systems, developer platforms, and production client products.",
+    "Portfolio of Chinmay Bhatt — B.Tech AI & Data Science student with 1.5 years of practical experience in developer community building, hackathon management, technical event operations, AI agents, and Next.js web development.",
 };
 
 export default function RootLayout({

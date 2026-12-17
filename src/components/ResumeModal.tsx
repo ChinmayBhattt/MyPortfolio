@@ -62,7 +62,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
           <div className="resume-block">
             <h4>Summary</h4>
             <p>
-              <strong>Chinmay Bhatt</strong> — Agentic AI Engineer &amp; Product Manager based in Jaipur, India. Co-Founder of Hacker&apos;s Unity (50,000+ community, 5M+ impressions), Product Manager at Trainzex AI, and Technical Trainer who has mentored 60,000+ students. Global Rank #7 on GitHub.
+              <strong>Chinmay Bhatt</strong> — B.Tech Student with 1.5 Years of Practical Experience in Developer Community building, Hackathon Management and Technical Event Operations.
             </p>
           </div>
 
@@ -71,74 +71,91 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
 
             <div className="resume-item">
               <div className="resume-item-head">
-                <span>Hacker&apos;s Unity — Co-Founder</span>
-                <span>May 2025 – Present · Jaipur, India</span>
+                <span>Hacker&apos;s Unity — Operations Manager</span>
+                <span>6 Jun 2025 – 28 Nov 2026 · Jaipur, India</span>
               </div>
               <ul>
                 <li>
-                  Co-founded and lead a student-focused tech organization with a 50,000+ network across India &amp; UK, generating 5M+ platform impressions.
+                  Organized 10+ National and International Hackathons, including HackStorm, WCHL 2025, the ChatGPT Codex Hackathon, SPHINX at MNIT, CodeWars and Code Yudh Chandigarh.
                 </li>
                 <li>
-                  Organized 10+ National and Global hackathons (HackStorm 1.0, HackVision, CodeWars, WCHL 2025) and 30+ tech events across Jaipur, Mumbai, and Delhi.
+                  Hosted 15+ tech events across Jaipur, Mumbai and Delhi and mentored student teams at 2 hackathons.
                 </li>
                 <li>
-                  Built AI-powered solutions using Python, Agentic AI, LLMs, RAG, LangChain, LangGraph, n8n, Zapier, and Make.
+                  Established 3 campus clubs (official chapters) at Pimpri Chinchwad University (PCU), S.S. Jain Subodh P.G. College and Arya College of Engineering (ACE).
                 </li>
                 <li>
-                  Achieved Global Rank #7 on GitHub and built a 10K+ LinkedIn audience with 250K+ impressions.
+                  Helped grow the network to 50,000+ members. Events and campus outreach contributed to 5 million impressions across Hacker&apos;s Unity platforms.
+                </li>
+                <li>
+                  Supported the launch of 7 startups through the community&apos;s network of developers and mentors.
                 </li>
               </ul>
             </div>
 
             <div className="resume-item">
               <div className="resume-item-head">
-                <span>Trainzex AI — Product Manager</span>
-                <span>Dec 2025 – Present · Jaipur, India</span>
+                <span>Trainzex AI — Web Development and SEO Intern</span>
+                <span>Dec 2025 – Feb 2026 · Jaipur, India</span>
               </div>
               <ul>
                 <li>
-                  Lead end-to-end development and delivery of AI-powered client products, ERP systems, and AI automation workflows.
+                  Built two client websites with Next.js and React, using Supabase for data storage and Resend for email.
                 </li>
                 <li>
-                  Improved technical SEO and collaborated with engineering teams to ship scalable AI-powered websites and digital platforms.
+                  Staycation Villas: Integrated Razorpay so guests could pay for villa bookings online, and improved on-page SEO for villa searches by including destination names in page metadata.
                 </li>
-              </ul>
-            </div>
-
-            <div className="resume-item">
-              <div className="resume-item-head">
-                <span>Internmitra — Technical Trainer</span>
-                <span>May 2026 – Aug 2026 · Haryana, India</span>
-              </div>
-              <ul>
                 <li>
-                  Trained and mentored 60,000+ students in Artificial Intelligence, Web Development, Cybersecurity, and App Development.
+                  Reflection Scrap Solutions LLP: Built a form for customers to request scrap pickups, and added an XML sitemap to help search engines discover and index the company&apos;s service pages.
                 </li>
               </ul>
             </div>
 
             <div className="resume-item">
               <div className="resume-item-head">
-                <span>Nexaboy Solutions — Technical Trainer</span>
-                <span>2025 – 2026</span>
+                <span>NexBora Technologies — Technical Mentor</span>
+                <span>1 Jun 2026 – 30 Jun 2026</span>
               </div>
               <ul>
                 <li>
-                  Trained students in practical software engineering and AI workflows to build production-ready products.
+                  Mentored students as they built AI and web projects during a one-month training program.
+                </li>
+                <li>
+                  Guided students in building a school management system (ERP-System-For-School), connecting interfaces to backend services through APIs, storing/retrieving data with databases, and debugging code.
                 </li>
               </ul>
             </div>
           </div>
 
           <div className="resume-block">
-            <h4>Key Projects</h4>
+            <h4>Projects</h4>
             <div className="resume-item">
               <div className="resume-item-head">
-                <span>Harpy AI · GitHub-Issue-Agent · AnveshakAI (ICP) · TxAI Client · Client Reflection Scrap</span>
+                <span>Harpy AI - Harness Agent</span>
+                <span>Cloudflare Workers AI, @cf/qwen/qwen3.8-27b, gemma-4-26b-a4b-it, Supabase</span>
               </div>
-              <p>
-                Built autonomous in-app agents (Harpy AI), multi-agent GitHub PR automation with Gemini &amp; LangGraph (GitHub Issue Agent), decentralized on-chain RAG on ICP (AnveshakAI), and client AI/ERP/scraping systems.
-              </p>
+              <ul>
+                <li>
+                  Built AI-powered version control, token activity sync and a code explorer for projects, libraries and workspace files.
+                </li>
+                <li>
+                  Added a Chrome DevTools Protocol (CDP) controller, tools to generate and read canvases, and a zero-dependency scanner that uses OCR to read documents and images.
+                </li>
+              </ul>
+            </div>
+            <div className="resume-item">
+              <div className="resume-item-head">
+                <span>GitHub Issue Agent</span>
+                <span>Python, LangGraph, Google Gemini</span>
+              </div>
+              <ul>
+                <li>
+                  Built AI agents that classify GitHub issues by priority and trace bugs to the relevant source files.
+                </li>
+                <li>
+                  Automated patch generation, testing and the creation of pull requests for review.
+                </li>
+              </ul>
             </div>
           </div>
 
@@ -146,8 +163,8 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
             <h4>Education</h4>
             <div className="resume-item" style={{ marginBottom: 0 }}>
               <div className="resume-item-head">
-                <span>Arya College of Engineering and IT — BTech in AI &amp; Data Science</span>
-                <span>2021 – 2025 · Jaipur, India</span>
+                <span>Arya College of Engineering and IT — B.Tech. in Artificial Intelligence and Data Science</span>
+                <span>2024 – 2028 · Jaipur, India</span>
               </div>
             </div>
           </div>

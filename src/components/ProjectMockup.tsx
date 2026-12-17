@@ -12,49 +12,20 @@ export function ProjectMockup({ type }: { type: MockupType }) {
             <span />
             <span />
           </div>
-          <span>hackersunity.in · Platform Overview</span>
-          <span>Live</span>
+          <span>hackersunity · Team &amp; Operations</span>
+          <span>50K+ Members</span>
         </div>
-        <div className="mock-body">
-          <div className="mock-badge-row">
-            <span className="mock-chip">50,000+ Builders</span>
-            <span className="mock-chip green">5M+ Impressions</span>
-            <span className="mock-chip purple">India &amp; UK</span>
-          </div>
-          <div className="mock-kpi-row">
-            <div className="mock-kpi">
-              <strong>10+</strong>
-              <span>Hackathons</span>
-            </div>
-            <div className="mock-kpi">
-              <strong>30+</strong>
-              <span>Tech Events</span>
-            </div>
-            <div className="mock-kpi">
-              <strong>3 Cities</strong>
-              <span>JAI · BOM · DEL</span>
-            </div>
-          </div>
-          <div className="mock-list">
-            <div className="mock-list-item">
-              <span>
-                <strong>WCHL 2025</strong> · Global Hackathon
-              </span>
-              <span className="mock-chip green">Shipped</span>
-            </div>
-            <div className="mock-list-item">
-              <span>
-                <strong>HackStorm 1.0 &amp; HackVision</strong>
-              </span>
-              <span className="mock-chip">National</span>
-            </div>
-            <div className="mock-list-item">
-              <span>
-                <strong>CodeWars</strong> · Student Builder League
-              </span>
-              <span className="mock-chip amber">Active</span>
-            </div>
-          </div>
+        <div style={{ padding: 0, overflow: "hidden" }}>
+          <img
+            src="https://res.cloudinary.com/p6qljeni/image/upload/v1793189942/hackers-unity/team/HuTeam.jpg"
+            alt="Hacker's Unity Team"
+            style={{
+              width: "100%",
+              height: "auto",
+              display: "block",
+              objectFit: "cover",
+            }}
+          />
         </div>
       </div>
     );
@@ -69,30 +40,30 @@ export function ProjectMockup({ type }: { type: MockupType }) {
             <span />
             <span />
           </div>
-          <span>harpy-agentic-ai · Execution Runtime</span>
-          <span>Running</span>
+          <span>harpy-ai · Harness Agent</span>
+          <span>Workers AI</span>
         </div>
         <div className="mock-body">
           <div className="mock-badge-row">
-            <span className="mock-chip coral">Beyond Chat Box</span>
-            <span className="mock-chip green">Authenticated Session</span>
+            <span className="mock-chip coral">@cf/qwen/qwen3.8-27b</span>
+            <span className="mock-chip green">gemma-4-26b-a4b-it</span>
           </div>
           <div className="mock-list">
             <div className="mock-list-item">
-              <span>1. Authenticate into target web app</span>
-              <code>auth.verify()</code>
+              <span>AI version control &amp; token activity sync</span>
+              <code>git.sync()</code>
             </div>
             <div className="mock-list-item">
-              <span>2. Plan multi-step UI &amp; API actions</span>
-              <code>agent.plan()</code>
+              <span>Code explorer for projects &amp; libraries</span>
+              <code>workspace.scan()</code>
             </div>
             <div className="mock-list-item">
-              <span>3. Execute workflow inside live session</span>
-              <code>task.complete()</code>
+              <span>Chrome DevTools Protocol (CDP) controller</span>
+              <code>cdp.control()</code>
             </div>
             <div className="mock-list-item">
-              <span>4. Verify state &amp; return structured result</span>
-              <span className="mock-chip green">Done</span>
+              <span>Canvas tools &amp; zero-dep OCR scanner</span>
+              <span className="mock-chip green">Docs &amp; Images</span>
             </div>
           </div>
         </div>
@@ -109,42 +80,36 @@ export function ProjectMockup({ type }: { type: MockupType }) {
             <span />
             <span />
           </div>
-          <span>github-issue-agent · /jobs/42</span>
-          <span>PR Opened</span>
+          <span>github-issue-agent · LangGraph</span>
+          <span>PR Ready</span>
         </div>
         <div className="mock-body">
           <div className="mock-kpi-row">
             <div className="mock-kpi">
               <strong>Triage</strong>
-              <span>Issue #108 parsed</span>
+              <span>Priority ranked</span>
+            </div>
+            <div className="mock-kpi">
+              <strong>Trace</strong>
+              <span>Bug localized</span>
             </div>
             <div className="mock-kpi">
               <strong>Patch</strong>
-              <span>3 files modified</span>
-            </div>
-            <div className="mock-kpi">
-              <strong>Tests</strong>
-              <span>14/14 passing</span>
+              <span>Tested &amp; PR</span>
             </div>
           </div>
           <div className="mock-list">
             <div className="mock-list-item">
-              <span>
-                <code>jobs/[id]</code> Live Log &amp; Diff Inspector
-              </span>
-              <span className="mock-chip purple">LangGraph</span>
+              <span>Classify GitHub issues by priority</span>
+              <span className="mock-chip purple">Gemini</span>
             </div>
             <div className="mock-list-item">
-              <span>
-                <code>repos/</code> Connected Repository Manager
-              </span>
-              <span className="mock-chip">Synced</span>
+              <span>Trace bugs to relevant source files</span>
+              <span className="mock-chip">LangGraph</span>
             </div>
             <div className="mock-list-item">
-              <span>
-                <code>pull-requests/</code> Audit Tracker
-              </span>
-              <span className="mock-chip green">PR #109 Ready</span>
+              <span>Automate patch, test &amp; pull request</span>
+              <span className="mock-chip green">PR Opened</span>
             </div>
           </div>
         </div>
@@ -152,7 +117,7 @@ export function ProjectMockup({ type }: { type: MockupType }) {
     );
   }
 
-  if (type === "anveshak-ai") {
+  if (type === "staycation-villas") {
     return (
       <div className="mock-window">
         <div className="mock-topbar">
@@ -161,70 +126,32 @@ export function ProjectMockup({ type }: { type: MockupType }) {
             <span />
             <span />
           </div>
-          <span>anveshak-ai · ICP Canister Node</span>
-          <span>On-Chain</span>
-        </div>
-        <div className="mock-body">
-          <div className="mock-badge-row">
-            <span className="mock-chip green">Internet Computer Protocol</span>
-            <span className="mock-chip">Zero-Leak Privacy</span>
-          </div>
-          <div className="mock-list">
-            <div className="mock-list-item">
-              <span>
-                <strong>Domain Ingestion</strong> · Custom docs &amp; context
-              </span>
-              <code>rag.index()</code>
-            </div>
-            <div className="mock-list-item">
-              <span>
-                <strong>Decentralized Inference</strong> · Canister compute
-              </span>
-              <code>icp.query()</code>
-            </div>
-            <div className="mock-list-item">
-              <span>
-                <strong>Personalized Expert</strong> · Verified citations
-              </span>
-              <span className="mock-chip green">Active</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    );
-  }
-
-  if (type === "txai-client") {
-    return (
-      <div className="mock-window">
-        <div className="mock-topbar">
-          <div className="mock-dots">
-            <span />
-            <span />
-            <span />
-          </div>
-          <span>txai-client · Trainzex AI</span>
-          <span>Production</span>
+          <span>staycation-villas · Next.js &amp; Supabase</span>
+          <span>Live</span>
         </div>
         <div className="mock-body">
           <div className="mock-kpi-row">
             <div className="mock-kpi">
-              <strong>ERP</strong>
-              <span>Workflows</span>
+              <strong>Next.js</strong>
+              <span>React UI</span>
+            </div>
+            <div className="mock-kpi">
+              <strong>Razorpay</strong>
+              <span>Bookings</span>
             </div>
             <div className="mock-kpi">
               <strong>SEO</strong>
-              <span>Growth</span>
-            </div>
-            <div className="mock-kpi">
-              <strong>AI</strong>
-              <span>Automation</span>
+              <span>Metadata</span>
             </div>
           </div>
           <div className="mock-list">
             <div className="mock-list-item">
-              <span>Automated client operations &amp; reporting</span>
-              <span className="mock-chip amber">Shipped</span>
+              <span>Online villa booking payments &amp; Resend emails</span>
+              <span className="mock-chip amber">Razorpay</span>
+            </div>
+            <div className="mock-list-item">
+              <span>Destination names in page metadata</span>
+              <span className="mock-chip green">On-Page SEO</span>
             </div>
           </div>
         </div>
@@ -240,22 +167,22 @@ export function ProjectMockup({ type }: { type: MockupType }) {
           <span />
           <span />
         </div>
-        <span>client-reflection-scrap · Pipeline</span>
-        <span>Automated</span>
+        <span>reflection-scrap-solutions · Next.js</span>
+        <span>Indexed</span>
       </div>
       <div className="mock-body">
         <div className="mock-badge-row">
-          <span className="mock-chip green">Data Extraction</span>
-          <span className="mock-chip">Structured JSON</span>
+          <span className="mock-chip green">Scrap Pickup Form</span>
+          <span className="mock-chip">XML Sitemap</span>
         </div>
         <div className="mock-list">
           <div className="mock-list-item">
-            <span>Target crawl &amp; reflection parser</span>
-            <code>scrap.run()</code>
+            <span>Customer scrap pickup request workflow</span>
+            <code>supabase + resend</code>
           </div>
           <div className="mock-list-item">
-            <span>Automated intelligence export</span>
-            <span className="mock-chip green">Verified</span>
+            <span>Search engine service page indexing</span>
+            <span className="mock-chip green">sitemap.xml</span>
           </div>
         </div>
       </div>
